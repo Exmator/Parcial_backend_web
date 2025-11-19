@@ -1,0 +1,8 @@
+com\javeriana\parcial\model\Clinica.class
+com\javeriana\parcial\repository\ClinicaRepository.class
+com\javeriana\parcial\ParcialApplication.class
+com\javeriana\parcial\controller\ClinicaController.class
+com\javeriana\parcial\model\Doctor.class
+com\javeriana\parcial\dtos\ClinicaDTO.class
+com\javeriana\parcial\ModelMapperConfiguration.class
+com\javeriana\parcial\repository\DoctorRepository.class
